@@ -1,0 +1,12 @@
+        ADTTE - Time-to-Event Analysis Values (AVAL = ADT - TRTSDT, +1 when on/after origin)       1
+
+Unique Subject Identifier  Parameter Code              Parameter  Time to Event Origin Date for Subject  Analysis Date  Analysis Value  Censor  After HSCT
+INO-001                    NONR            Non-Relapse Mortality                             2021-01-04     2021-05-04             121       1  Y
+INO-001                    OS              Overall Survival                                  2021-01-04     2021-05-04             121       1  Y
+INO-002                    NONR            Non-Relapse Mortality                             2021-01-18     2021-04-18              91       2  N
+INO-002                    OS              Overall Survival                                  2021-01-18     2021-04-18              91       0  N
+INO-003                    NONR            Non-Relapse Mortality                             2021-02-01     2021-08-20             201       1  Y
+INO-003                    OS              Overall Survival                                  2021-02-01     2021-08-20             201       1  Y
+INO-004                    NONR            Non-Relapse Mortality                             2021-02-15     2021-04-01              46       2  N
+INO-004                    OS              Overall Survival                                  2021-02-15     2021-04-01              46       0  N
+

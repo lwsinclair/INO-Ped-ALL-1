@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T04:14:30Z",
+  "_captured_run_id": "r_019ed3c7b5ae7892bd7884e0125a1f05",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote wk40 (8 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR",
+    "Macro error"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

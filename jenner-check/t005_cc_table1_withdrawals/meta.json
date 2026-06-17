@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_cc_table1_withdrawals",
+  "source_file": "program/INO-Ped-ALL-1_CC_Table1.sas",
+  "source_blob_sha": "1a2df033de0428d953cda3728191183f0496b048",
+  "source_commit": "94cc062c0909b7cce9a87e621724fcce744e4ea9",
+  "tier": "real_data",
+  "notes": "Case-review listing of early withdrawals. The selection (WITHDRAW disposition records whose outcome is not COMPLETED, DOSLV=1) kept verbatim. libraw.adds -> work.adds (5-row sample, 2 selected); DDE/Excel tail replaced by PROC PRINT of the same columns."
+}

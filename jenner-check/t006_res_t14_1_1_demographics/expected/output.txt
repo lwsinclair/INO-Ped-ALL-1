@@ -1,0 +1,33 @@
+                 T14.1.1 - Baseline continuous characteristics (PROC MEANS engine)                 1
+
+Characteristic    Statistic              Value
+Age (yr)        N            8
+Age (yr)        Mean +/- SD  8.5 +/- 3.74
+Age (yr)        Median       8.0
+Age (yr)        Min - Max    4 - 15
+BSA (m2)        N            8
+BSA (m2)        Mean +/- SD  0.966 +/- 0.2697
+BSA (m2)        Median       0.915
+BSA (m2)        Min - Max    0.66 - 1.45
+Height          N            8
+Height          Mean +/- SD  129.6 +/- 20.67
+Height          Median       128.5
+Height          Min - Max    102 - 162
+Weight          N            8
+Weight          Mean +/- SD  28.16 +/- 11.292
+Weight          Median       25.90
+Weight          Min - Max    16.1 - 49.5
+BMI             N            8
+BMI             Mean +/- SD  16.088 +/- 1.2778
+BMI             Median       15.600
+BMI             Min - Max    15.10 - 18.90
+
+                 T14.1.1 - Baseline categorical characteristics (PROC FREQ engine)                 1
+
+Characteristic  Level  n     %
+Sex                 1  4  50.0
+Sex                 2  4  50.0
+Age group           1  4  50.0
+Age group           2  3  37.5
+Age group           3  1  12.5
+

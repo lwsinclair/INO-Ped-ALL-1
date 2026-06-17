@@ -1,0 +1,7 @@
+                         T14.2.1.1 - Complete Response Rate (CR / CRi, PPS)                        1
+
+                endpoint   N  Responders  Rate pct
+CR + CRi (best response)  11  8.0003      72.73
+CR                        11  6.0005      54.55
+CRi                       11  1.9998      18.18
+

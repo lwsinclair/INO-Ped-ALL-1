@@ -1,0 +1,16 @@
+                       T14.3.1 - Adverse Event Overview (Safety Analysis Set)                      1
+
+         Adverse event category  n      %
+Subjects with >=1 adverse event  8
+Total number of adverse events   2
+Treatment-emergent AE            8  100.0
+Treatment-related AE             8  100.0
+Serious AE                       5  62.5
+Grade 3-4 AE                     4  50.0
+Grade 3-5 AE                     6  75.0
+Grade 5 AE                       2  25.0
+AE leading to drug withdrawn     3  37.5
+AE leading to dose reduced       4  50.0
+AE leading to drug interrupted   3  37.5
+Both dose reduced & interrupted  3  37.5
+

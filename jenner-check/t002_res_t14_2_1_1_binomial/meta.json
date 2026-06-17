@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_res_t14_2_1_1_binomial",
+  "source_file": "program/INO-Ped-ALL-1_RES_T14.2.1.1.sas",
+  "source_blob_sha": "f76e398f17497236cf8b9bf65f71f931bea39e84",
+  "source_commit": "94cc062c0909b7cce9a87e621724fcce744e4ea9",
+  "tier": "real_data",
+  "notes": "Complete-response-rate table. base derivation (AVALC1/2/3 = CR/CRi flags) and the %bin macro (PROC FREQ binomial(level=Y)) kept verbatim. libraw.adrs -> work.adrs (12-row sample, PPS subset = 11); response rates CR+CRi 72.73% / CR 54.55% / CRi 18.18%; DDE/Excel tail replaced by PROC PRINT."
+}

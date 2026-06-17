@@ -1,0 +1,9 @@
+                             T10.1.1 - Subject Enrollment by Study Site                            1
+
+                                                Site   N
+Registration Set                                      10
+National Cancer Center Hospital                       3
+National Hospital Organization Nagoya Medical Center  2
+Osaka City General Hospital                           1
+National Hospital Organization Kyushu Cancer Center   4
+

@@ -1,0 +1,74 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to V7.
+NOTE: Option LS changed to 100.
+NOTE: DATA work.adrs
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote work.adrs (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adrs
+
+
+NOTE: Read 12 rows from work.adrs.
+NOTE: Wrote adrs (11 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA base
+
+
+NOTE: Read 11 rows from adrs.
+NOTE: Wrote base (11 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA wk01
+
+
+NOTE: Read 1 rows from wk01.
+NOTE: Wrote wk01 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA wk02
+
+
+NOTE: Read 1 rows from wk02.
+NOTE: Wrote wk02 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA wk03
+
+
+NOTE: Read 1 rows from wk03.
+NOTE: Wrote wk03 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resp_rate
+
+
+NOTE: Read 1 rows from wk01.
+NOTE: Read 2 rows from wk02.
+NOTE: Read 3 rows from wk03.
+NOTE: Wrote resp_rate (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=resp_rate
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables

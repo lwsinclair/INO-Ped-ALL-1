@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_res_t10_1_1_site_enroll",
+  "source_file": "program/INO-Ped-ALL-1_RES_T10.1.1.sas",
+  "source_blob_sha": "cccc4a2f01d66e4275ad27ee5c57011c5941752b",
+  "source_commit": "94cc062c0909b7cce9a87e621724fcce744e4ea9",
+  "tier": "real_data",
+  "notes": "Enrollment-by-site table. SITEID->SITEIDN SELECT/WHEN recode and the %freq macro (PROC FREQ out= outcum, MERGE against a do-loop skeleton, n/%) kept verbatim. libraw.adsl -> work.adsl (10-row sample); %val total count uses count(distinct) without the bare WHERE; DDE/Excel tail replaced by PROC PRINT with the table's site names."
+}

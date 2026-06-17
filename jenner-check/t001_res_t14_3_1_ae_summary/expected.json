@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T04:14:30Z",
+  "_captured_run_id": "r_019ed3c7a0767d82877d5d032d9febad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote chk3 (3 rows, 1 columns).",
+    "NOTE: Wrote wk00 (12 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR",
+    "Macro error"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

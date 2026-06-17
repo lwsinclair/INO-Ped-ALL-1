@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_res_t14_3_1_ae_summary",
+  "source_file": "program/INO-Ped-ALL-1_RES_T14.3.1.sas",
+  "source_blob_sha": "a916c2e4da5f8ff81b5e7b76e63fadcb21d789cd",
+  "source_commit": "94cc062c0909b7cce9a87e621724fcce744e4ea9",
+  "tier": "real_data",
+  "notes": "Adverse-event overview table. chk1/chk2/chk3 MERGE (subjects with both a dose reduction and an interruption), %val PROC SQL count(distinct) per safety criterion, wk00 n(%) cells - kept verbatim. libraw.adae -> work.adae (12-row sample); %STR()-quoted predicates passed inline and AETOXGR grade groups derived as flags so the macro counts via equality; DDE/Excel tail replaced by PROC PRINT."
+}

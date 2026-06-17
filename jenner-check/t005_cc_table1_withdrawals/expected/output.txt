@@ -1,0 +1,6 @@
+                      CC Table 1 - Subjects who discontinued before completion                     1
+
+Subject  Discontinued                         Site  Sex  Age  Disposition date  Study day            Reason
+003-001             1  Osaka City General Hospital  M      9        2021-08-20        200  WITHDRAWAL BY SU
+004-001             1  NHO Kyushu Cancer Center     F      4        2021-04-01         45  PROGRESSIVE DISE
+

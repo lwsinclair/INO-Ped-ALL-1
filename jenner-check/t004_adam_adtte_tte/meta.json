@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_adam_adtte_tte",
+  "source_file": "program/INO-Ped-ALL-1_ADaM_ADTTE.sas",
+  "source_blob_sha": "e03d624fc1ecbf31c4a3a698e618a1cdcc2a9f8d",
+  "source_commit": "94cc062c0909b7cce9a87e621724fcce744e4ea9",
+  "tier": "real_data",
+  "notes": "Time-to-event ADaM derivation. Prior-HSCT flag (wk10/AHSCT merge), Overall-Survival and Non-Relapse-Mortality parameter derivations with censoring, the union, the date arithmetic AVAL=ADT-TRTSDT(+1) and the PROC SQL CREATE TABLE labels/formats kept verbatim. libout.adsl/adds + libraw.pr -> work datasets (4 subjects); libout output write replaced by PROC PRINT."
+}

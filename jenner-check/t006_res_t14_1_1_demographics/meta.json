@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_res_t14_1_1_demographics",
+  "source_file": "program/INO-Ped-ALL-1_RES_T14.1.1.sas",
+  "source_blob_sha": "0174db59e9c1bfc536e3065138ed4eb3feb145c6",
+  "source_commit": "94cc062c0909b7cce9a87e621724fcce744e4ea9",
+  "tier": "real_data",
+  "notes": "Baseline demographics. The %mean engine (PROC MEANS n/mean/std/median/min/max, cell formatting, PROC TRANSPOSE) and the %freq engine (PROC FREQ out= outcum, MERGE skeleton, n/%) kept verbatim. libraw.adsl -> work.adsl (8-row sample); CNT uses count(distinct) inline; DDE/Excel tail replaced by two PROC PRINTs (continuous + categorical)."
+}
